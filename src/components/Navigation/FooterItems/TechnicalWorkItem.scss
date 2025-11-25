@@ -1,0 +1,34 @@
+$block: '.technical-work-item';
+
+// шрифт поменять
+#{$block} {
+    width: 38px; 
+    height: 38px;
+    border-radius: 7px;
+
+    background-color: var(--g-color-base-neutral-light);
+
+    // --gn-aside-header-item-background-color-hover: var(--g-color-base-neutral-light-hover);
+
+    &_theme_warn {
+        // --gn-aside-header-item-background-color-hover: pink;
+
+        background-color: var(--g-color-base-warning-light);        
+    }
+
+    &_theme_danger {
+        // --gn-aside-header-item-background-color-hover: var(--g-color-base-danger-light-hover);
+
+        background-color: var(--g-color-base-danger-light);
+    }
+
+    &__icon {
+        &_theme_warn {
+            color: var(--g-color-base-warning-heavy);        
+        }
+    
+        &_theme_danger {
+            color: var(--g-color-base-danger-heavy);
+        }
+    }
+}

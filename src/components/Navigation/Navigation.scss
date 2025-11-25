@@ -1,0 +1,37 @@
+@import '@gravity-ui/uikit/styles/mixins';
+
+$block: '.navigation';
+
+#{$block} {
+    &__item-balance {
+        @include text-code-2();
+    }
+
+    &__link {
+        display: flex;
+        width: 100%;
+        align-items: center;
+
+        &,
+        &:hover,
+        &:active,
+        &:visited,
+        &:focus {
+            text-decoration: none;
+            outline: none;
+            color: inherit;
+        }
+
+        &_menu-item {
+            height: 100%;
+        }
+
+        &_service {
+            font-weight: 600;
+
+            & svg {
+                color: var(--g-color-text-primary);
+            }
+        }
+    }
+}
